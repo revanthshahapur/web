@@ -35,7 +35,7 @@ const HeroBanner = () => {
               asChild 
               size="lg" 
               variant="outline"
-              className="border-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary"
+              className="border-2 border-primary-foreground bg-primary-foreground/10 backdrop-blur-sm text-primary-foreground hover:bg-primary-foreground hover:text-primary font-semibold"
             >
               <Link to="/about">Learn More</Link>
             </Button>
