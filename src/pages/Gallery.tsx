@@ -1,16 +1,17 @@
 import { Card } from "@/components/ui/card";
-import heroImage from "@/assets/hero-banner.jpg";
+import heroImage from "@/assets/hero-banner1.jpg";
 import studentsImage from "@/assets/students-learning.jpg";
-import principalImage from "@/assets/principal.jpg";
+import priceDistributionImage from "@/assets/price distrbution.jpg";
+import Activity from "@/assets/activity.jpg";
 
 const Gallery = () => {
   const galleryItems = [
     { id: 1, image: heroImage, title: "School Campus", category: "Campus" },
     { id: 2, image: studentsImage, title: "Students Learning", category: "Academics" },
-    { id: 3, image: principalImage, title: "Our Leadership", category: "Staff" },
+    { id: 3, image: priceDistributionImage, title: "Our Leadership", category: "Staff" },
     { id: 4, image: heroImage, title: "Sports Day", category: "Events" },
     { id: 5, image: studentsImage, title: "Science Lab", category: "Facilities" },
-    { id: 6, image: principalImage, title: "Annual Day", category: "Events" },
+    { id: 6, image: Activity, title: "Annual Day", category: "Events" },
     { id: 7, image: heroImage, title: "Library", category: "Facilities" },
     { id: 8, image: studentsImage, title: "Art Class", category: "Activities" },
   ];
