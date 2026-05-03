@@ -2,11 +2,11 @@
   "rewrites": [
     {
       "source": "/sms",
-      "destination": "https://YOUR-SMS-PROJECT.vercel.app/sms"
+      "destination": "https://mysmsadmin.vercel.app/sms"
     },
     {
       "source": "/sms/:path*",
-      "destination": "https://YOUR-SMS-PROJECT.vercel.app/sms/:path*"
+      "destination": "https://mysmsadmin.vercel.app/sms/:path*"
     }
   ]
 }
